@@ -1,0 +1,221 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container-one{
+  background-color: black;
+  color: aliceblue;
+  padding: 20px;
+
+}
+.container_one_title{
+  font-size: 30px;
+  padding-bottom: 10px;
+}
+.container_one_disc{
+  font-size: 20px;
+}
+.container{
+  text-align: center;
+  padding: 10px;
+}
+
+.container-2{
+  text-align: center;
+  margin: 10px;
+  padding: 10px;
+  
+  
+}
+
+.card-1{
+  width: 225px;
+  display: inline-block;
+  text-align: center;
+  background-color: rgb(233, 233, 233);
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid black 2px;
+  vertical-align: top;
+}
+.card-1_disc{
+  padding-bottom: 10px;
+}
+.card-1_img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  
+}
+.card-1_button{
+  background-color: black;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.card-1_button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: solid black 1px;
+}
+
+.card-2{
+  width: 225px;
+  display: inline-block;
+  text-align: center;
+  background-color: rgb(233, 233, 233);
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid black 2px;
+  vertical-align: top;
+}
+.card-2_disc{
+  padding-bottom: 10px;
+}
+.card-2_img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  
+}
+.card-2_button{
+  background-color: black;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.card-2_button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: solid black 1px;
+}
+.card-3{
+  width: 225px;
+  height: 437px;
+  display: inline-block;
+  text-align: center;
+  background-color: rgb(233, 233, 233);
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid black 2px;
+  vertical-align: top;
+}
+.card-3_title{
+  font-size: 25px;
+}
+.card-3_disc{
+  padding-bottom: 26px;
+}
+.card-1_img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  
+}
+.card-3_button{
+  background-color: black;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.card-3_button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: solid black 1px;
+}
+.card-4{
+  width: 225px;
+  height: 437px;
+  display: inline-block;
+  text-align: center;
+  background-color: rgb(233, 233, 233);
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid black 2px;
+  vertical-align: top;
+}
+.card-4_disc{
+  padding-bottom: 26px;
+}
+.card-4_img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  
+}
+.card-4_button{
+  background-color: black;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.card-4_button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: solid black 1px;
+}
+.card-5{
+  width: 225px;
+  height: 437px;
+  display: inline-block;
+  text-align: center;
+  background-color: rgb(233, 233, 233);
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  border: solid black 2px;
+  vertical-align: top;
+}
+.card-5_disc{
+  padding-bottom: 26px;
+}
+.card-5_img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  
+}
+.card-5_button{
+  background-color: black;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.card-5_button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: solid black 1px;
+}
+.container-3{
+  background-color: black;
+  
+  padding: 10px;
+  color: white;
+  margin-top: 20px;
+}
+.table{
+  padding-left: 790px;
+}
+.container-3__submit{
+  margin-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  background-color: yellow;
+}
+.container-3__submit:hover{
+  background-color: azure;
+  color: black;
+}
+
+
